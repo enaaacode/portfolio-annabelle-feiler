@@ -1,0 +1,245 @@
+---
+layout: default
+title: Annabelle Feiler – Grafikdesign und Webdesign
+description: Grafikdesign, Illustration und Webdesign mit Fokus auf Inklusion und Barrierefreiheit.
+---
+
+
+<div class="outter-wrapper">
+
+    <div class="gradient-yellow" aria-hidden="true"></div>
+    <div class="gradient-pink" aria-hidden="true"></div>
+    <div class="gradient-blue" aria-hidden="true"></div>
+
+    <!-- Skip-Link -->
+    <a href="#main-content" class="skip-link">
+        Zum Hauptinhalt springen
+    </a>
+
+    <!-- scroll back up button -->
+    <a href="#main-nav" class="scroll-up" aria-label="Zurück nach oben">
+        ↑
+    </a>
+
+    <nav id="main-nav" aria-label="Hauptnavigation">
+        <a href="#referenzen">Referenzen</a>
+        <a href="#kompetenzen">Leistungen</a>
+        <a href="#about">Über mich</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section class="hero-container">
+
+            <h1>
+                Hi, ich bin <span>Annabelle&nbsp;Feiler.</span>
+            </h1>
+            <p>Illustratorin, Grafik- und Webdesignerin,</p>
+            <p><span>neugierig & offen für Neues.</span></p>
+
+            <button type="button" class="sound-button" onclick="playSound('sound1')" aria-label="Entenlaut abspielen">
+                <img src="{{ '/assets/images/af-duck.png' | relative_url }}" alt="">
+            </button>
+
+            <audio id="sound1" src="{{ '/assets/sound/quack-sound.mp3' | relative_url }}" preload="none"></audio>
+
+        </section>
+
+        <section class="section-default" id="referenzen">
+            <h2>Ausgewählte Arbeiten</h2>
+
+            <div class="container-arbeiten">
+
+                {% for referenz in site.data.referenzen %}
+
+                <article class="referenz-kachel">
+
+                    <div class="referenz-bild">
+                        <img src="{{ '/assets/images/referenzen/' | append: referenz.bild | relative_url }}"
+                            alt="{{ referenz.alt }}" loading="lazy" decoding="async">
+
+                        {% if referenz.status %}
+                        <div class="referenz-overlay">
+                            <span>{{ referenz.status }}</span>
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <!--
+                    <div class="referenz-text">
+                        <h3>{{ referenz.titel }}</h3>
+                        <p>{{ referenz.beschreibung }}</p>
+                    </div>
+                    -->
+
+                </article>
+
+                {% endfor %}
+
+            </div>
+        </section>
+
+        <section class="section-default meine-kompetenzen" id="kompetenzen">
+            <h2>Meine Kompetenzen</h2>
+            <div class="three-col-container">
+
+                {% for kompetenz in site.data.kompetenzen %}
+
+                <div class="three-col-element">
+
+                    <h3>{{ kompetenz.titel }}</h3>
+
+                    <ul>
+                        {% for punkt in kompetenz.punkte %}
+                        <li>{{ punkt }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+
+                {% endfor %}
+
+            </div>
+        </section>
+
+        <section class="section-default container-two-column" id="werte">
+
+            <div class="left-column">
+
+                <img src="{{ '/assets/images/af-russia.png' | relative_url }}" alt="" class="img-effect" loading="lazy"
+                    decoding="async">
+
+            </div>
+            <div class="right-column">
+
+                <div class="kompetenzen-container">
+                    <small>Was mir wichtig ist</small>
+
+                    {% for wert in site.data.werte %}
+
+                    <div class="kompetenz">
+                        <h3>{{ wert.titel }}</h3>
+                    </div>
+
+                    {% unless forloop.last %}
+                    <hr>
+                    {% endunless %}
+
+                    {% endfor %}
+
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section-default look-and-feel" id="look">
+            <h2>Look & Feel</h2>
+
+            <div class="container-four-column">
+                {% for item in site.data.look %}
+
+                <div class="four-col-element">
+
+                    {% if item.sound %}
+
+                    <button type="button" class="sound-button" onclick="playSound('{{ item.sound }}')"
+                        aria-label="{{ item.alt }} – Sound abspielen">
+                        <img src="{{ '/assets/images/look/' | append: item.bild | relative_url }}" alt="" loading="lazy"
+                            decoding="async">
+                    </button>
+
+                    {% else %}
+
+                    <img src="{{ '/assets/images/look/' | append: item.bild | relative_url }}" alt="{{ item.alt }}"
+                        loading="lazy" decoding="async">
+
+                    {% endif %}
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+        </section>
+
+        <section class="section-default container-two-column" id="about">
+
+            <div class="left-column">
+                <div class="profilbild">
+                    <img src="{{ '/assets/images/af-profilbild.jpg' | relative_url }}" alt="Foto von Annabelle"
+                        loading="lazy" decoding="async">
+                </div>
+            </div>
+            <div class="right-column">
+                <div class="about-text">
+
+                    <div class="about-text">
+
+                        <h2>Über mich</h2>
+
+                        <p class="introduction">
+                            Hi, ich bin Annabelle
+                        </p>
+
+                        <p>
+                            Ich verbinde gestalterische Klarheit mit einem sensiblen Blick für
+                            Menschen und gesellschaftliche Zusammenhänge.
+                        </p>
+
+                        <p>
+                            Meine Arbeit ist feministisch, diskriminierungssensibel
+                            und inklusiv. Im Webdesign bilden Nachhaltigkeit,
+                            digitale Souveränität, Open-Source-Technologien und
+                            digitale Barrierefreiheit die Grundlage meiner
+                            Gestaltungspraxis.
+                        </p>
+
+                    </div>
+                    <div class="werdegang">
+
+                        <p>Seit 2017 ✳ Selbstständige Designerin</p>
+                        <p>2017-2022 ✳ Design Studium (Bachelor of Arts)</p>
+                        <p>2015-2017 ✳ Ausbildung zur Mediengestalterin</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-default" id="specials">
+            <h2>Specials</h2>
+
+            <div class="container-three-column special-offers-column">
+
+                {% for special in site.data.specials %}
+
+                <div class="three-col-element special-offer">
+                    <h3>{{ special.titel }}</h3>
+                    <p>{{ special.beschreibung }}</p>
+                </div>
+
+                {% endfor %}
+
+            </div>
+        </section>
+
+        <section class="section-default" id="kontakt">
+
+            <div class="kontakt-text">
+                <p>Lass uns etwas</p>
+                <span>in Bewegung bringen.</span>
+            </div>
+
+
+            <p>Ich freue mich auf deine Nachricht an
+                <a href="mailto:hello@annabelle-feiler.com">
+                    hello@annabelle-feiler.com
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    {% include footer.html %}
+
+</div>
