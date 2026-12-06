@@ -69,6 +69,7 @@ li::before {
 
     text-decoration: none;
     color: inherit;
+    z-index: 100;
 }
 
 /* gradient for background */

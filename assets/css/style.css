@@ -31,8 +31,7 @@ nav {
 
 @media (max-width: 800px) {
   nav {
-    justify-content: center;
-    color: transparent;
+    display: none;
   }
 }
 
@@ -55,7 +54,6 @@ nav a:hover {
   justify-content: center;
   gap: 1rem;
   text-align: center;
-
 }
 
 .hero-duck {
