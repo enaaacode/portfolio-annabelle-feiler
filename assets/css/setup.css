@@ -72,6 +72,12 @@ li::before {
     z-index: 100;
 }
 
+@media (max-width: 800px) {
+    .scroll-up {
+        display: none;
+    }
+}
+
 /* gradient for background */
 
 .gradient-yellow {
