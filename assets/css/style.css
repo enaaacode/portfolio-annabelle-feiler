@@ -41,7 +41,11 @@ nav a {
 }
 
 nav a:hover {
-  font-weight: 900;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: currentColor;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
 }
 
 
@@ -334,4 +338,18 @@ footer {
 
 .footer-content p {
   line-height: 1.7;
+}
+
+.mailadress {
+  text-decoration: none;
+  color: inherit;
+  font-family: var(--font-mono);
+}
+
+.mailadress:hover {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: currentColor;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
 }
