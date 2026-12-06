@@ -3,7 +3,7 @@ layout: default
 title: Annabelle Feiler – Grafikdesign und Webdesign
 description: Grafikdesign, Illustration und Webdesign mit Fokus auf Inklusion und Barrierefreiheit.
 ---
-
+<audio id="sound1" src="{{ '/assets/sound/quack-sound.mp3' | relative_url }}" preload="none"></audio>
 
 <div class="outter-wrapper">
 
@@ -30,6 +30,17 @@ description: Grafikdesign, Illustration und Webdesign mit Fokus auf Inklusion un
 
     <main id="main-content">
 
+        <section class="mobile-hero-container">
+
+            <button type="button" class="sound-button" onclick="playSound('sound1')" aria-label="Entenlaut abspielen">
+                <img src="{{ '/assets/images/af-duck.png' | relative_url }}" alt="" class="hero-duck">
+            </button>
+
+            <h1>Hi, ich bin<br>Annabelle Feiler</h1>
+            <p>Illustratorin, Grafik- und Webdesignerin, <br> neugierig & offen für Neues.</p>
+
+        </section>
+
         <section class="hero-container">
 
             <h1>
@@ -39,10 +50,8 @@ description: Grafikdesign, Illustration und Webdesign mit Fokus auf Inklusion un
             <p><span>neugierig & offen für Neues.</span></p>
 
             <button type="button" class="sound-button" onclick="playSound('sound1')" aria-label="Entenlaut abspielen">
-                <img src="{{ '/assets/images/af-duck.png' | relative_url }}" alt="">
+                <img src="{{ '/assets/images/af-duck.png' | relative_url }}" alt="" class="hero-duck">
             </button>
-
-            <audio id="sound1" src="{{ '/assets/sound/quack-sound.mp3' | relative_url }}" preload="none"></audio>
 
         </section>
 
@@ -196,10 +205,15 @@ description: Grafikdesign, Illustration und Webdesign mit Fokus auf Inklusion un
 
                     </div>
                     <div class="werdegang">
-
                         <p>Seit 2017 ✳ Selbstständige Designerin</p>
                         <p>2017-2022 ✳ Design Studium (Bachelor of Arts)</p>
                         <p>2015-2017 ✳ Ausbildung zur Mediengestalterin</p>
+                    </div>
+
+                    <div class="werdegang-mobile">
+                        <p><small>Seit 2017</small> <br> Selbstständige Designerin</p>
+                        <p><small>2017-2022</small> <br> Design Studium (Bachelor of Arts)</p>
+                        <p><small>2015-2017</small> <br> Ausbildung zur Mediengestalterin</p>
                     </div>
                 </div>
             </div>
