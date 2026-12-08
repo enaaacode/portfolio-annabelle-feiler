@@ -153,8 +153,8 @@ description: Grafikdesign, Illustration und Webdesign mit Fokus auf Inklusion un
 
                     <button type="button" class="sound-button" onclick="playSound('{{ item.sound }}')"
                         aria-label="{{ item.alt }} – Sound abspielen">
-                        <img src="{{ '/assets/images/look/' | append: item.bild | relative_url }}" alt="" loading="lazy"
-                            decoding="async">
+                        <img src="{{ '/assets/images/look/' | append: item.bild | relative_url }}" alt="{{ item.alt }}"
+                            loading="lazy" decoding="async">
                     </button>
 
                     {% else %}
