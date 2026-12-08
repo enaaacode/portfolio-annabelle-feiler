@@ -64,6 +64,11 @@ h3 {
     font-size: clamp(1.2rem, 2vw, 1.5rem);
 }
 
+.kompetenz p {
+    font-weight: 300;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+}
+
 /* hero section + kontakt section */
 
 .hero-container,
