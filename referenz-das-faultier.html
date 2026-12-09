@@ -1,0 +1,108 @@
+---
+layout: default
+title: "Das Faultier | Illustriertes Kinderbuch"
+description: "Eine Geschichte von Manfred Kyber, illustriert von Annabelle Feiler"
+---
+
+<div class="outter-wrapper">
+
+    <div class="gradient-yellow faultier-rosa" aria-hidden="true"></div>
+    <div class="gradient-pink faultier-green" aria-hidden="true"></div>
+    <div class="gradient-blue" aria-hidden="true"></div>
+
+    {% include af-logo.html %}
+
+    <main class="main-content">
+
+        <section class="project-hero section-default container-two-column">
+            <div class="left-column project-hero-text">
+                {% include back-button.html %}
+                <h1>Das Faultier</h1>
+
+                <table class="project-facts">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Kategorie</th>
+                            <td>Kinderbuch · Illustration</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Format</th>
+                            <td>20 x 19 cm</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Umfang</th>
+                            <td>32 Seiten</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Druck</th>
+                            <td>Hardcover mit Fadenbindung</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Jahr</th>
+                            <td>2022</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="right-column">
+                <div class="referenz-bild project-hero-bild">
+                    <img src="/assets/images/referenzen/referenz-4.jpg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="project-description section-default" style="max-width: 750px;">
+
+            <h2>Projektbeschreibung</h2>
+
+            <p>Eine Geschichte von Manfred Kyber, von mir illustriert.
+
+                Im Mittelpunkt der Geschichte steht ein Pinseläffchen, das mithilfe eines Ratgeberbuches lernen möchte,
+                energischer und durchsetzungsfähiger zu werden. Bei der Lektüre begegnet es einem Faultier, das ganz in
+                seiner Ruhe versunken ist und gelegentlich vor sich hin seufzt. Das Äffchen ist überzeugt, dass auch das
+                Faultier etwas mehr Energie gut gebrauchen könnte, und beginnt deshalb, ihm aus seinem Ratgeberbuch
+                vorzulesen.
+
+                Doch das Faultier hat keinerlei Interesse daran, sein gemütliches Wesen zu ändern. Während das Äffchen
+                eifrig vorliest, schläft es kurzerhand ein. Als das Äffchen dies bemerkt, gerät es in
+                Rage.</p>
+        </section>
+
+        <section class="project-gallery section-default">
+
+            <div class="three-column-gallery">
+                {% for item in site.data.referenz-faultier %}
+
+                <div class="gallery-element">
+
+                    <img src="{{ item.bild }}" alt="{{ item.alt }}" loading="lazy" decoding="async">
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+        </section>
+
+
+        <section class="section-default">
+
+            <div class="kontakt-text">
+                <p>Lass uns etwas</p>
+                <span>in Bewegung bringen.</span>
+            </div>
+
+
+            <p>Ich freue mich auf deine Nachricht an
+                <a href="mailto:hello@annabelle-feiler.com" class="mailadress">
+                    hello@annabelle-feiler.com
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    {% include footer.html %}
+
+</div>

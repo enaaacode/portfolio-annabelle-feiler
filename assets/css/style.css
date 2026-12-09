@@ -1,5 +1,6 @@
 body {
   min-height: 100vh;
+  background-color: #F9F9F9;
 }
 
 html,
@@ -20,7 +21,7 @@ body {
   overflow-y: clip;
 }
 
-#main-content {
+.main-content {
   display: flex;
   flex-direction: column;
   gap: clamp(2rem, 7vw, 7rem);
@@ -121,6 +122,7 @@ nav a:hover {
 
 /* - - - - - - - - - - - Ausgewählte Arbeiten - - - - - - - - - - -  */
 
+
 .container-arbeiten {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -134,7 +136,14 @@ nav a:hover {
   min-width: 0;
 }
 
+.referenz-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
 .referenz-bild {
+  position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
   overflow: hidden;
@@ -146,20 +155,75 @@ nav a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.5s ease;
 }
 
-.referenz-text {
+/* Overlay */
+.referenz-overlay {
+  position: absolute;
+  inset: 0;
   display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.35s ease;
 }
 
+.referenz-overlay h3 {
+  margin: 0;
+  transform: translateY(15px);
+  transition: transform 0.35s ease;
+}
+
+/* Hover-Effekt */
+.referenz-link:hover img {
+  transform: scale(1.07);
+}
+
+.referenz-link:hover .referenz-overlay {
+  opacity: 1;
+}
+
+.referenz-link:hover .referenz-overlay h3 {
+  transform: translateY(0);
+}
+
+/* Tastaturbedienung */
+.referenz-link:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.referenz-link:focus-visible .referenz-overlay {
+  opacity: 1;
+}
+
+.referenz-link:focus-visible img {
+  transform: scale(1.07);
+}
+
+/* Mobile */
 @media (max-width: 700px) {
   .container-arbeiten {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
 }
+
+/* Bewegungsreduktion */
+@media (prefers-reduced-motion: reduce) {
+
+  .referenz-bild img,
+  .referenz-overlay,
+  .referenz-overlay h3 {
+    transition: none;
+  }
+}
+
 
 /* - - - - - - - - - - - Two Column - - - - - - - - - - -  */
 /* - - - - - - - - - - - Werte - - - - - - - - - - -  */

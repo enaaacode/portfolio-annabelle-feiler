@@ -9,24 +9,9 @@ layout: default
     <div class="gradient-pink" aria-hidden="true"></div>
     <div class="gradient-blue" aria-hidden="true"></div>
 
-    <!-- Skip-Link -->
-    <a href="#main-content" class="skip-link">
-        Zum Hauptinhalt springen
-    </a>
+    {% include navigation.html %}
 
-    <!-- scroll back up button -->
-    <a href="#main-nav" class="scroll-up" aria-label="Zurück nach oben">
-        ↑
-    </a>
-
-    <nav id="main-nav" aria-label="Hauptnavigation">
-        <a href="#referenzen">Referenzen</a>
-        <a href="#kompetenzen">Leistungen</a>
-        <a href="#about">Über mich</a>
-        <a href="#kontakt">Kontakt</a>
-    </nav>
-
-    <main id="main-content">
+    <main class="main-content">
 
         <section class="mobile-hero-container">
 
@@ -62,25 +47,20 @@ layout: default
                 {% for referenz in site.data.referenzen %}
 
                 <article class="referenz-kachel">
+                    <a href="{{ referenz.link }}" class="referenz-link">
+                        <div class="referenz-bild">
+                            <img src="{{ '/assets/images/referenzen/' | append: referenz.bild | relative_url }}"
+                                alt="{{ referenz.alt }}" loading="lazy" decoding="async">
 
-                    <div class="referenz-bild">
-                        <img src="{{ '/assets/images/referenzen/' | append: referenz.bild | relative_url }}"
-                            alt="{{ referenz.alt }}" loading="lazy" decoding="async">
+                            <div class="referenz-overlay">
+                                <h3>{{ referenz.titel }}</h3>
 
-                        {% if referenz.status %}
-                        <div class="referenz-overlay">
-                            <span>{{ referenz.status }}</span>
+                                {% if referenz.status %}
+                                <span>{{ referenz.status }}</span>
+                                {% endif %}
+                            </div>
                         </div>
-                        {% endif %}
-                    </div>
-
-                    <!--
-                    <div class="referenz-text">
-                        <h3>{{ referenz.titel }}</h3>
-                        <p>{{ referenz.beschreibung }}</p>
-                    </div>
-                    -->
-
+                    </a>
                 </article>
 
                 {% endfor %}

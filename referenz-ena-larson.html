@@ -1,0 +1,92 @@
+---
+layout: default
+title: "ena larson | Illustrationen zur nordischen Mythologie"
+description: "Projektbeschreibung und Bilder."
+---
+
+<div class="outter-wrapper">
+
+    <div class="gradient-yellow ena-larson-rosa" aria-hidden="true"></div>
+    <div class="gradient-pink ena-larson-blue" aria-hidden="true"></div>
+    <div class="gradient-blue" aria-hidden="true"></div>
+
+    {% include af-logo.html %}
+
+    <main class="main-content">
+
+        <section class="project-hero section-default container-two-column">
+            <div class="left-column project-hero-text">
+                {% include back-button.html %}
+                <h1>ena larson</h1>
+
+                <table class="project-facts">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Projekt</th>
+                            <td>Eigener Online Shop</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Kategorie</th>
+                            <td>Branding · Illustration · Print</td>
+                        </tr>
+                        <th scope="row">Zeitraum</th>
+                        <td>2020-2024</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="right-column">
+                <div class="referenz-bild project-hero-bild">
+                    <img src="/assets/images/referenzen/referenz-3.jpg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="project-description section-default" style="max-width: 750px;">
+
+            <h2>Projektbeschreibung</h2>
+
+            <p>Während der Corona-Pandemie entstand die Idee zu meinem Etsy-Shop. Dort verkaufte ich Postkarten,
+                Sticker, Pins und Poster mit Motiven aus der nordischen Mythologie. Zwischen Göttinnen und Göttern,
+                Fabelwesen und alten Legenden wurde Ena Larson
+                zur Geschichtenerzählerin und erweckte die mythischen Figuren mit viel Liebe zum Detail zum Leben.
+            </p>
+        </section>
+
+        <section class="project-gallery section-default">
+
+            <div class="three-column-gallery">
+                {% for item in site.data.referenz-ena-larson %}
+
+                <div class="gallery-element">
+
+                    <img src="{{ item.bild }}" alt="{{ item.alt }}" loading="lazy" decoding="async">
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+        </section>
+
+        <section class="section-default">
+
+            <div class="kontakt-text">
+                <p>Lass uns etwas</p>
+                <span>in Bewegung bringen.</span>
+            </div>
+
+
+            <p>Ich freue mich auf deine Nachricht an
+                <a href="mailto:hello@annabelle-feiler.com" class="mailadress">
+                    hello@annabelle-feiler.com
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    {% include footer.html %}
+
+</div>

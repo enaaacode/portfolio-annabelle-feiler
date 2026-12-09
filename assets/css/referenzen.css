@@ -1,0 +1,138 @@
+.back-button,
+.af-logo {
+    text-decoration: none;
+    color: inherit;
+}
+
+.back-button:hover,
+.af-logo:hover {
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: currentColor;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1.5px;
+}
+
+.af-logo {
+    padding-top: 1.25rem;
+    font-family: var(--font-primary);
+    font-weight: 700;
+}
+
+.af-logo span {
+    font-weight: 300;
+}
+
+.project-hero {
+    display: flex;
+}
+
+.project-hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.project-facts {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.project-facts th,
+.project-facts td {
+    padding: 1rem 0;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--light-grey);
+    font-size: 0.8rem;
+}
+
+.project-facts th {
+    width: 8rem;
+    font-weight: 700;
+    padding-right: 1.25rem;
+}
+
+.project-facts td {
+    font-weight: 400;
+}
+
+.project-facts tr:last-child th,
+.project-facts tr:last-child td {
+    border-bottom: none;
+}
+
+
+.three-column-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+@media (max-width: 800px) {
+    .three-column-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.gallery-element {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.gallery-element img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+}
+
+.referenz-screenshot {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    overflow: hidden;
+}
+
+.referenz-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+}
+
+
+/* - - - - - - - - - - - Müttergenesungswerk Broschüren - - - - - - - - - - -  */
+
+.mgw-broschure-green {
+    background: radial-gradient(circle, #ACC456 0%, transparent 50%);
+}
+
+.mgw-broschure-lightblue {
+    background: radial-gradient(circle, #A2BDDB 0%, transparent 50%);
+}
+
+.mgw-hand-icon {
+    width: 180px;
+    height: auto;
+    margin: 0 auto;
+
+}
+
+.faultier-rosa {
+    background: radial-gradient(circle, #FBC3CA 0%, transparent 50%);
+}
+
+.faultier-green {
+    background: radial-gradient(circle, #C2DFA9 0%, transparent 50%);
+}
+
+.ena-larson-rosa {
+    background: radial-gradient(circle, #f0c5c0 0%, transparent 50%);
+}
+
+.ena-larson-blue {
+    background: radial-gradient(circle, #A2BDDB 0%, transparent 50%);
+
+}
